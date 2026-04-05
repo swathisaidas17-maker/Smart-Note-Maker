@@ -1,0 +1,59 @@
+.heading{
+    text-align: center;    
+    font-size: xx-large; 
+    font-family: 'Lora', serif;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.headingpt2{
+    font-size: x-large; 
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+}
+
+body{
+    background-image: linear-gradient(#3e1f47,#212f45);
+    color: #76949f;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.glass-card{
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 2.5rem;
+    border-radius: 20px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.05);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+input {
+    background-color: rgba(255, 255, 255, 0.089);
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    box-sizing: border-box;
+}
+
+button{
+    background-color: rgba(255, 255, 255, 0.089);
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+}
+
+button:hover {
+    transform: scale(1.05);
+}

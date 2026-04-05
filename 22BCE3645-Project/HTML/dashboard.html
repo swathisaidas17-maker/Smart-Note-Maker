@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../CSS/dashstyle.css">
+    <title>Dashboard</title>
+</head>
+
+<body >
+    <header>
+        <h1>Smart Note <span class="headpt2">Maker</span></h1>
+        <nav>
+            <ul>
+                <li class="dropdown">Options
+                    <ul class="dropdown-menu">
+                        <li><a href="dashboard.html">Create New</a></li>
+                        <li><a href="saved.html">Saved Notes</a></li>
+                        <li><a href="main.html">Home</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <div id="noteStack" class="stack-container"></div>
+    <div class="note-card">
+        <div class="card-header">
+            <input type="text" id="noteTitle" placeholder="Note Title..." class="title-input">
+            <span class="date-stamp"></span>
+        </div>
+        
+        <div class="card-body">
+            <textarea id="noteContent" placeholder="Start writing your thoughts..."></textarea>
+        </div>
+
+        <div class="card-footer">
+            <button onclick="saveNote(this)" class="btn-save">Save Note</button>
+            <div class="status"></div>
+        </div>
+        <button onclick="addNewNote()" class="btn-save">+ Add New Note</button>
+        <button onclick="removeNote(this)" class="btn-delete">- Remove This Note</button>
+        </div>
+    </div>
+
+    <script src="../JS/dash.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,42 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="../CSS/savedstyle.css">
+        <title>Saved Notes</title>
+    </head>
+    <body>
+        <header>
+        <h1>Smart Note <span class="headpt2">Maker</span></h1>
+        <nav>
+            <ul>
+                <li class="dropdown">Options
+                    <ul class="dropdown-menu">
+                        <li><a href="dashboard.html">Create New</a></li>
+                        <li><a href="saved.html">Saved Notes</a></li>
+                        <li><a href="main.html">Home</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+        <div class="sidebar">
+            <h3>Saved Notes</h3>
+            <ul id="savedNotesList"></ul>
+        <button onclick="clearAllNotes()" class="btn-delete">Clear All Memory</button>
+    </div>
+
+    <div id="noteDisplay" class="display-card">
+        <br>
+        <input type="text" id="viewTitle" class="title-input" placeholder="Title">
+        <hr>
+        <textarea id="viewContent" class="note-editor" placeholder="Note content..."></textarea>
+        
+        <div class="card-footer">
+            <button id="updateBtn" onclick="updateCurrentNote()" class="btn-save" >Save Changes</button>
+            <span class="status"></span>
+        </div>
+    </div>
+
+    <script src="../JS/saved.js"></script>
+    </body>
+</html>
